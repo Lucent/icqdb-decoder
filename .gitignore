@@ -1,0 +1,11 @@
+# local only: ICQ installers and their extracted program files (Mirabilis/AOL copyright), Ghidra projects,
+# the bundled Ghidra and JDK, third-party reference sources, and any decoded output
+work/
+refs/
+tools/ghidra_*/
+tools/jdk-*/
+tools/native_build.log
+*.jsonl
+*.idx
+*.dat
+__pycache__/
